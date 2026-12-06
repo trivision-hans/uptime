@@ -1,7 +1,7 @@
 url: https://api.pi.trivision.io/healthz
 status: up
 code: 200
-responseTime: 525
-lastUpdated: 2026-12-05T03:56:15.339Z
+responseTime: 587
+lastUpdated: 2026-12-06T03:35:00.242Z
 startTime: 2025-04-14T07:07:51.155Z
 generator: Upptime <https://github.com/upptime/upptime>
